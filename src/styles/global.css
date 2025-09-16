@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--background);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* Colors (Light Theme) */
+:root {
+  --primary: #2ECC71;
+  --secondary: #E67E22;
+  --background: #F9F9F9;
+  --card-bg: #FFFFFF;
+  --text-dark: #2C3E50;
+  --text-muted: #7F8C8D;
+  --border: #E0E0E0;
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+  --background: #1E1E1E;
+  --card-bg: #2A2A2A;
+  --text-dark: #F5F5F5;
+  --text-muted: #B0B0B0;
+  --primary: #27AE60;
+  --secondary: #E67E22;
+}
